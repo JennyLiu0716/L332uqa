@@ -1,0 +1,25 @@
+(scalpel_lx) chenx@Jenny:/mnt/d/Cambridge/course/uqa/paper_project/code/isca24_SAT_scalpel/isca24_SAT_scalpel/experiments$ python graph_14.py 
+/home/chenx/miniconda3/envs/scalpel_lx/lib/python3.11/site-packages/z3/z3core.py:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+specified:
++X______Z
++_X_____Z
++__X____Z
++___X___Z
++____X__Z
++_____XZ_
++_____ZXZ
++ZZZZZ_ZX
+==============================================================
+resulting:
++X______Z
++ZZZZZ_ZX
++_X_____Z
++__X____Z
++___X___Z
++____X__Z
++_____XZ_
++_____ZXZ
+==============================================================
+specified and resulting stabilizers are equivalent.
+Optimized depth for graph 14: 2

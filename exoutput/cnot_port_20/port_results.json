@@ -1,0 +1,1949 @@
+[
+  {
+    "id": 1,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": true,
+    "solve_time": 0.2710089683532715,
+    "vars": 469,
+    "clauses": 2260,
+    "n_i": 2,
+    "n_j": 2,
+    "n_k": 3,
+    "n_s": 4
+  },
+  {
+    "id": 2,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.21097326278686523,
+    "vars": 472,
+    "clauses": 2377
+  },
+  {
+    "id": 3,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2090756893157959,
+    "vars": 474,
+    "clauses": 2355
+  },
+  {
+    "id": 4,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20281147956848145,
+    "vars": 473,
+    "clauses": 2339
+  },
+  {
+    "id": 5,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2043304443359375,
+    "vars": 471,
+    "clauses": 2331
+  },
+  {
+    "id": 6,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20864439010620117,
+    "vars": 470,
+    "clauses": 2408
+  },
+  {
+    "id": 7,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20473861694335938,
+    "vars": 476,
+    "clauses": 2385
+  },
+  {
+    "id": 8,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.21122503280639648,
+    "vars": 471,
+    "clauses": 2386
+  },
+  {
+    "id": 9,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": -2.1843738555908203,
+    "vars": 471,
+    "clauses": 2386
+  },
+  {
+    "id": 10,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.203871488571167,
+    "vars": 474,
+    "clauses": 2354
+  },
+  {
+    "id": 11,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20762920379638672,
+    "vars": 472,
+    "clauses": 2363
+  },
+  {
+    "id": 12,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20647192001342773,
+    "vars": 471,
+    "clauses": 2359
+  },
+  {
+    "id": 13,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2108461856842041,
+    "vars": 473,
+    "clauses": 2377
+  },
+  {
+    "id": 14,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20540308952331543,
+    "vars": 472,
+    "clauses": 2402
+  },
+  {
+    "id": 15,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20662403106689453,
+    "vars": 474,
+    "clauses": 2380
+  },
+  {
+    "id": 16,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": true,
+    "solve_time": 0.25704097747802734,
+    "vars": 469,
+    "clauses": 2379,
+    "n_i": 2,
+    "n_j": 2,
+    "n_k": 3,
+    "n_s": 4
+  },
+  {
+    "id": 17,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20383644104003906,
+    "vars": 471,
+    "clauses": 2331
+  },
+  {
+    "id": 18,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2013568878173828,
+    "vars": 474,
+    "clauses": 2406
+  },
+  {
+    "id": 19,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20697259902954102,
+    "vars": 474,
+    "clauses": 2366
+  },
+  {
+    "id": 20,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20321083068847656,
+    "vars": 473,
+    "clauses": 2326
+  },
+  {
+    "id": 21,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20185136795043945,
+    "vars": 471,
+    "clauses": 2383
+  },
+  {
+    "id": 22,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.207932710647583,
+    "vars": 474,
+    "clauses": 2367
+  },
+  {
+    "id": 23,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2089841365814209,
+    "vars": 472,
+    "clauses": 2376
+  },
+  {
+    "id": 24,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2057483196258545,
+    "vars": 471,
+    "clauses": 2357
+  },
+  {
+    "id": 25,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2061760425567627,
+    "vars": 473,
+    "clauses": 2365
+  },
+  {
+    "id": 26,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20360589027404785,
+    "vars": 474,
+    "clauses": 2355
+  },
+  {
+    "id": 27,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20718002319335938,
+    "vars": 476,
+    "clauses": 2414
+  },
+  {
+    "id": 28,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20525908470153809,
+    "vars": 473,
+    "clauses": 2390
+  },
+  {
+    "id": 29,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20369243621826172,
+    "vars": 473,
+    "clauses": 2378
+  },
+  {
+    "id": 30,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20825433731079102,
+    "vars": 474,
+    "clauses": 2420
+  },
+  {
+    "id": 31,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2038431167602539,
+    "vars": 474,
+    "clauses": 2433
+  },
+  {
+    "id": 32,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2063596248626709,
+    "vars": 471,
+    "clauses": 2384
+  },
+  {
+    "id": 33,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20590901374816895,
+    "vars": 469,
+    "clauses": 2352
+  },
+  {
+    "id": 34,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2037351131439209,
+    "vars": 472,
+    "clauses": 2413
+  },
+  {
+    "id": 35,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20496582984924316,
+    "vars": 474,
+    "clauses": 2392
+  },
+  {
+    "id": 36,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20364618301391602,
+    "vars": 473,
+    "clauses": 2402
+  },
+  {
+    "id": 37,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20685291290283203,
+    "vars": 471,
+    "clauses": 2359
+  },
+  {
+    "id": 38,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.2042233943939209,
+    "vars": 470,
+    "clauses": 2316
+  },
+  {
+    "id": 39,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20405292510986328,
+    "vars": 476,
+    "clauses": 2360
+  },
+  {
+    "id": 40,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20480561256408691,
+    "vars": 471,
+    "clauses": 2436
+  },
+  {
+    "id": 41,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.20583701133728027,
+    "vars": 471,
+    "clauses": 2384
+  },
+  {
+    "id": 42,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      }
+    ],
+    "solve_success": false,
+    "solve_time": 0.21539855003356934,
+    "vars": 474,
+    "clauses": 2392
+  },
+  {
+    "id": 43,
+    "ports": [
+      {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          0
+        ],
+        "direction": "+K",
+        "z_basis_direction": "I"
+      },
+      {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "J"
+      },
+      {
+        "location": [
+          0,
+          1,
+          3
+        ],
+        "direction": "-K",
+        "z_basis_direction": "I"
+      }
+    ],
+    "solve_success": true,
+    "solve_time": 0.2669203281402588,
+    "vars": 472,
+    "clauses": 2362,
+    "n_i": 2,
+    "n_j": 2,
+    "n_k": 3,
+    "n_s": 4
+  }
+]

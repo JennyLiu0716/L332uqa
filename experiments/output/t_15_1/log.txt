@@ -1,0 +1,40 @@
+(scalpel_lx) chenx@Jenny:/mnt/d/Cambridge/course/uqa/paper_project/code/isca24_SAT_scalpel/isca24_SAT_scalpel/experiments$ python t_15_1.py 
+/home/chenx/miniconda3/envs/scalpel_lx/lib/python3.11/site-packages/z3/z3core.py:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+specified:
++X___XXX_X__X_XX_
++_X__XX_XX_X_X_X_
++__X_X_XXXX__XX__
++___X_XXXXXXX____
++ZZZ_Z___________
++ZZ_Z_Z__________
++Z_ZZ__Z_________
++_ZZZ___Z________
++ZZZZ____Z______Z
++__ZZ_____Z_____Z
++_Z_Z______Z____Z
++Z__Z_______Z___Z
++_ZZ_________Z__Z
++Z_Z__________Z_Z
++ZZ____________ZZ
++________XXXXXXXX
+==============================================================
+resulting:
++X___XXX__XX_X__X
++Z______Z___Z_ZZZ
++_X__XX_X_X_X_X_X
++_Z_____Z___Z_Z__
++__X_X_XX__XX__XX
++__Z____Z___Z__Z_
++___X_XXX____XXXX
++___Z___Z_____ZZ_
++____Z__Z___Z___Z
++_____Z_Z_____Z_Z
++______ZZ______ZZ
++________XXXXXXXX
++________Z__Z_ZZ_
++_________Z_Z_Z_Z
++__________ZZ__ZZ
++____________ZZZZ
+==============================================================
+specified and resulting stabilizers are equivalent.

@@ -1,0 +1,5 @@
+pattern,frequency_percent,avg_solve_time,count
+Uniform Basis,66.66666666666666,0.2640249729156494,2
+Planar Arrangement,100.0,0.26499009132385254,3
+2D Grid,100.0,0.26499009132385254,3
+Top-Bottom Pairs,100.0,0.26499009132385254,3

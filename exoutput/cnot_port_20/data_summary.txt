@@ -1,0 +1,71 @@
+LATTICE SURGERY DATA SUMMARY
+==================================================
+
+Total experiments: 43
+SAT cases: 3
+UNSAT cases: 40
+
+Columns available:
+  - id: 43 non-null values
+  - status: 43 non-null values
+  - solve_time_seconds: 43 non-null values
+  - vars: 43 non-null values
+  - clauses: 43 non-null values
+  - ports: 43 non-null values
+  - num_ports: 43 non-null values
+  - i_min: 43 non-null values
+  - i_max: 43 non-null values
+  - i_range: 43 non-null values
+  - i_mean: 43 non-null values
+  - j_min: 43 non-null values
+  - j_max: 43 non-null values
+  - j_range: 43 non-null values
+  - j_mean: 43 non-null values
+  - k_min: 43 non-null values
+  - k_max: 43 non-null values
+  - k_range: 43 non-null values
+  - k_mean: 43 non-null values
+  - all_k_direction: 43 non-null values
+  - num_k_direction: 43 non-null values
+  - num_plus: 43 non-null values
+  - num_minus: 43 non-null values
+  - sign_balance: 43 non-null values
+  - all_same_sign: 43 non-null values
+  - has_both_signs: 43 non-null values
+  - num_i_basis: 43 non-null values
+  - num_j_basis: 43 non-null values
+  - all_same_basis: 43 non-null values
+  - mixed_basis: 43 non-null values
+  - is_planar: 43 non-null values
+  - is_2d_grid: 43 non-null values
+  - has_diagonal: 43 non-null values
+  - volume: 43 non-null values
+  - port_density: 43 non-null values
+  - top_bottom_pairs: 43 non-null values
+  - all_same_k: 43 non-null values
+  - corners: 43 non-null values
+  - dimacs_exists: 43 non-null values
+  - dimacs_size_bytes: 43 non-null values
+  - dimacs_vars: 43 non-null values
+  - dimacs_clauses: 43 non-null values
+  - log_status: 43 non-null values
+  - log_conflicts: 43 non-null values
+  - log_decisions: 43 non-null values
+  - log_propagations: 43 non-null values
+  - log_process_time: 43 non-null values
+  - log_memory_bytes: 43 non-null values
+  - solution_exists: 3 non-null values
+  - n_i: 3 non-null values
+  - n_j: 3 non-null values
+  - n_k: 3 non-null values
+  - n_p: 3 non-null values
+  - n_s: 3 non-null values
+  - port_cubes: 3 non-null values
+  - num_stabilizers: 3 non-null values
+  - total_stab_terms: 3 non-null values
+  - ki_ratio: 3 non-null values
+  - kj_ratio: 3 non-null values
+  - gltf_exists: 3 non-null values
+  - clauses_per_var: 43 non-null values
+  - time_per_var: 43 non-null values
+  - time_per_clause: 43 non-null values
